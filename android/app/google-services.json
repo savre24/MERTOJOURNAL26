@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "269007359942",
+    "project_id": "metrojournalonline-af810",
+    "storage_bucket": "metrojournalonline-af810.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:269007359942:android:d98894db65301879f6acc7",
+        "android_client_info": {
+          "package_name": "com.savre.metrojournal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "269007359942-kd1efcl4a9cf7v753k5m6hnbib3vfcnh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.savre.metrojournal",
+            "certificate_hash": "499beb152e901144c293763fa4dd7fc46c1d47dd"
+          }
+        },
+        {
+          "client_id": "269007359942-ftnrpnebr4vpm6flkuilpaplpgq63rog.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeN3rJ-RwWEkM4pfrlZWj5ILLoCH3cP_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "269007359942-ftnrpnebr4vpm6flkuilpaplpgq63rog.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
